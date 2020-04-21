@@ -1,1 +1,1 @@
-# Welcome to the Storybook/AEM Wiki
+## Welcome to the Storybook/AEM Wiki
