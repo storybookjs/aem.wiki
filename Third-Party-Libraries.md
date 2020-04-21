@@ -14,6 +14,7 @@
 
 ### Usage
 ```
+// .storybook/preview.js
 addDecorator(aemMetadata({
   libs: [
     ‘/apps/core/wcm/components/’
