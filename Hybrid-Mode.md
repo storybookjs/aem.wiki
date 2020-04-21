@@ -33,9 +33,16 @@ Storybook/AEM supports a hybrid mode for rendering components. Hybrid mode combi
 - We need a switch to toggle between standalone vs hybrid
 - **Proposed Design:**
   - Extend the aemMetadata decorator
-            - `renderMode: 'standalone' || 'hybrid'`
-            - `displayMode: 'standalone' || 'hybrid'`
-            - `mode: 'standalone' || 'hybrid'`
+  - Supports global or story specific usage
+  - Possible Names:
+```
+// Use one of these keys - or another to be proposed
+addDecorator(aemMetadata({
+  renderMode: 'standalone' || 'hybrid',
+  displayMode: 'standalone' || 'hybrid',
+  mode: 'standalone' || 'hybrid',
+}));
+```
 <details>
   <summary>Notes</summary>
 
