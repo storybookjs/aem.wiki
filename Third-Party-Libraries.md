@@ -11,6 +11,8 @@
 - This must be done recursively against all files retrieved from AEM - e.g. includes of includes
 - For all data-sly-use instances, we must add a model
 - This should be part of the CLI
+- These files need to be cached - perhaps .storybook/.libs
+
 
 ### Usage
 ```
