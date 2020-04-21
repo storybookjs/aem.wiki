@@ -22,11 +22,11 @@ Storybook/AEM supports a hybrid mode for rendering components. Hybrid mode combi
 <details>
   <summary>Notes</summary>
 
-  - There needs to exist a middleware configuration for the proxy
-    - Options
-      - User manually creates the file + configurations
-      - We create the file and manage it behind the scenes
-      - We create the file for the user, populate it with our best guess, they can adjust as needed
+- There needs to exist a middleware configuration for the proxy
+  - Options
+    - User manually creates the file + configurations
+    - We create the file and manage it behind the scenes
+    - We create the file for the user, populate it with our best guess, they can adjust as needed
 </details>
 
 ### Toggle
@@ -38,9 +38,12 @@ Storybook/AEM supports a hybrid mode for rendering components. Hybrid mode combi
             - `mode: 'standalone' || 'hybrid'`
 <details>
   <summary>Notes</summary>
+
 - Could be a story-by-story setting as well,
   - Some stories in hybrid mode
   - Some stories in standalone mode
+</details>
+
 - Setup
     - Hybrid mode requires the storybook-aem configuration object
         - Would need to halt startup, and flag the user in the console if they don't have the configuration, but are using hybrid mode configurations
