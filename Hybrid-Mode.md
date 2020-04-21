@@ -29,10 +29,12 @@ Storybook/AEM supports a hybrid mode for rendering components. Hybrid mode combi
     - We create the file for the user, populate it with our best guess, they can adjust as needed
 </details>
 
+---
+
 ### Toggle
 - We need a switch to toggle between standalone vs hybrid
 - **Proposed Design:**
-  - Extend the aemMetadata decorator
+  - Extend the `aemMetadata` decorator
   - Supports global or story specific usage
   - Possible Names:
 ```
@@ -43,6 +45,7 @@ addDecorator(aemMetadata({
   mode: 'standalone' || 'hybrid',
 }));
 ```
+
 <details>
   <summary>Notes</summary>
 
@@ -51,6 +54,14 @@ addDecorator(aemMetadata({
   - Some stories in standalone mode
 </details>
 
-- Setup
-    - Hybrid mode requires the storybook-aem configuration object
-        - Would need to halt startup, and flag the user in the console if they don't have the configuration, but are using hybrid mode configurations
+---
+
+### Configuration Object
+- Hybrid mode requires the storybook-aem configuration object
+
+
+<details>
+  <summary>Notes</summary>
+
+- Would need to halt startup, and flag the user in the console if they don't have the configuration, but are using hybrid mode configurations?
+</details>
