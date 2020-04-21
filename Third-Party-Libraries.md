@@ -1,6 +1,6 @@
 ## Proposed Design:
 
-### Add new param to aemMetadata decorator: `libs`
+### Add new param to `aemMetadata` decorator: `libs`
 - `libs` param accepts an array of strings which represent paths in AEM
 - This array of strings is used to fetch HTML/CSS/JS from AEM
 
