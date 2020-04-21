@@ -31,8 +31,8 @@ Storybook/AEM supports a hybrid mode for rendering components. Hybrid mode combi
 
 ---
 
-### Toggle
-- We need a switch to toggle between standalone vs hybrid
+### Mode
+- We need a switch to toggle between standalone vs hybrid modes
 - **Proposed Design:**
   - Extend the `aemMetadata` decorator
   - Supports global or story specific usage
