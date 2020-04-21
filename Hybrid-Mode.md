@@ -13,6 +13,8 @@ Storybook/AEM supports a hybrid mode for rendering components. Hybrid mode combi
 
 ## Tech Design
 
+> This tech design is a work in progress, and not finalized
+
 ### Proxy
 - For hybrid mode to work properly, we need a proxy so that we can perform CORS operations from the sb/aem port to the aem port
 - **Proposed Design:**
