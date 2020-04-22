@@ -25,4 +25,5 @@ addDecorator(aemMetadata({
 });
 ```
 
-## TODO - Data Mapping
+## TODO 
+Data Mapping using the generic component and potentially information from the dialog xml combined with the infinity json - this solution would only provide a partial mapping and additional mapping may have to be handled by the user
