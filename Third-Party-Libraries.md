@@ -12,6 +12,7 @@
 - For all data-sly-use instances, we must add a model
 - This should be part of the CLI
 - These files need to be cached - perhaps .storybook/.libs
+- Perhaps it’s possible to update the component inclusion to be based on paths instead of types?
 
 
 ### Usage
